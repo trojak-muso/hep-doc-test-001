@@ -1,0 +1,538 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-e-afa/e-fa-m2m-g-p-g-p-interf-sz" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.2"><title data-rh=true>eÁFA M2M (gép-gép) interfész | HEP dokumentáció</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://trojak-muso.github.io/hep-doc-test-001/img/docusaurus-social-card.jpg /><meta data-rh=true name=twitter:image content=https://trojak-muso.github.io/hep-doc-test-001/img/docusaurus-social-card.jpg /><meta data-rh=true property=og:url content=https://trojak-muso.github.io/hep-doc-test-001/docs/e-afa/e-fa-m2m-g-p-g-p-interf-sz /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-default-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-default-current /><meta data-rh=true property=og:title content="eÁFA M2M (gép-gép) interfész | HEP dokumentáció"/><meta data-rh=true name=description content=Bevezetés /><meta data-rh=true property=og:description content=Bevezetés /><link data-rh=true rel=icon href=/hep-doc-test-001/img/favicon.ico /><link data-rh=true rel=canonical href=https://trojak-muso.github.io/hep-doc-test-001/docs/e-afa/e-fa-m2m-g-p-g-p-interf-sz /><link data-rh=true rel=alternate href=https://trojak-muso.github.io/hep-doc-test-001/docs/e-afa/e-fa-m2m-g-p-g-p-interf-sz hreflang=en /><link data-rh=true rel=alternate href=https://trojak-muso.github.io/hep-doc-test-001/docs/e-afa/e-fa-m2m-g-p-g-p-interf-sz hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://trojak-muso.github.io/hep-doc-test-001/docs/e-afa/e-fa-m2m-g-p-g-p-interf-sz","name":"eÁFA M2M (gép-gép) interfész","position":1}]}</script><link rel=alternate type=application/rss+xml href=/hep-doc-test-001/blog/rss.xml title="HEP dokumentáció RSS Feed"><link rel=alternate type=application/atom+xml href=/hep-doc-test-001/blog/atom.xml title="HEP dokumentáció Atom Feed"><link rel=stylesheet href=/hep-doc-test-001/assets/css/styles.f8989b77.css /><script src=/hep-doc-test-001/assets/js/runtime~main.b202a93b.js defer></script><script src=/hep-doc-test-001/assets/js/main.fa03e918.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme-085")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><link rel=preload as=image href=/hep-doc-test-001/img/logo.svg /><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/hep-doc-test-001/><div class=navbar__logo><img src=/hep-doc-test-001/img/logo.svg alt="My Site Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/hep-doc-test-001/img/logo.svg alt="My Site Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">HEP</b></a><a aria-current=page class="navbar__item navbar__link navbar__link--active" href=/hep-doc-test-001/docs/intro>HEP Basic</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class=sidebarViewport_aRkj><div class=sidebar_njMd><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/intro><span class=linkLabel_WmDU>Introduction</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/f-k-nyv><span class=linkLabel_WmDU>Főkönyv</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/ltal-nos-forgalmi-ad-kezel-se><span class=linkLabel_WmDU>Általános forgalmi adó kezelése</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/online-sz-mla><span class=linkLabel_WmDU>Online számla</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/elektronikus-sz-mla><span class=linkLabel_WmDU>Elektronikus számla</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/bankkezel-s><span class=linkLabel_WmDU>Bankkezelés</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/k-vetel-sek-s-k-telezetts-gek><span class=linkLabel_WmDU>Követelések és kötelezettségek</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/elad-si-el-leg-funkcionalit-sa><span class=linkLabel_WmDU>Eladási előleg funkcionalitása</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/helyesb-t-sz-mla><span class=linkLabel_WmDU>Helyesbítő számla</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/k-szletkezel-s><span class=linkLabel_WmDU>Készletkezelés</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/befektetett-eszk-z-menedzsment><span class=linkLabel_WmDU>Befektetett eszköz menedzsment</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/kiterjesztett-gy-rt-i-felel-ss-gv-llal-s-kgyf-epr><span class=linkLabel_WmDU>Kiterjesztett gyártói felelősségvállalás (KGYF/EPR)</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/h-zip-nzt-r><span class=linkLabel_WmDU>Házipénztár</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/termel-sir-ny-t-s><span class=linkLabel_WmDU>Termelésirányítás</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/beszerz-si-el-leg-funkcionalit-sa><span class=linkLabel_WmDU>Beszerzési előleg funkcionalitása</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/hep-doc-test-001/docs/iktat-s-bej-v-bizonylatok><span class=linkLabel_WmDU>Iktatás – Bejövő bizonylatok</span></a><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role=button aria-expanded=true href=/hep-doc-test-001/docs/e-afa/e-fa-m2m-g-p-g-p-interf-sz><span class=categoryLinkLabel_W154>eÁFA</span></a></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current=page tabindex=0 href=/hep-doc-test-001/docs/e-afa/e-fa-m2m-g-p-g-p-interf-sz><span class=linkLabel_WmDU>eÁFA M2M (gép-gép) interfész</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/hep-doc-test-001/docs/e-afa/e-afa-miki><span class=linkLabel_WmDU>Miki lapja (eÁFA téma)</span></a></ul></ul></nav></div></div></aside><main class=docMainContainer_TBSr><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class=docItemContainer_Djhp><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label=Breadcrumbs><ul class=breadcrumbs><li class=breadcrumbs__item><a aria-label="Home page" class=breadcrumbs__link href=/hep-doc-test-001/><svg viewBox="0 0 24 24" class=breadcrumbHomeIcon_YNFT><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill=currentColor /></svg></a><li class=breadcrumbs__item><span class=breadcrumbs__link>eÁFA</span><li class="breadcrumbs__item breadcrumbs__item--active"><span class=breadcrumbs__link>eÁFA M2M (gép-gép) interfész</span></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>eÁFA M2M (gép-gép) interfész</h1></header><h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=bevezetés>Bevezetés<a href=#bevezetés class=hash-link aria-label="Direct link to Bevezetés" title="Direct link to Bevezetés" translate=no>​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=törvényi-környezet>Törvényi környezet<a href=#törvényi-környezet class=hash-link aria-label="Direct link to Törvényi környezet" title="Direct link to Törvényi környezet" translate=no>​</a></h3>
+<p>Az eÁFA (elektronikus áfarendszer) jogszabályi hátterét és működési környezetét Magyarországon elsősorban az általános forgalmi adóról szóló 2007. évi CXXVII. törvény (Áfa tv.) határozza meg, szoros összefüggésben az adózás rendjéről szóló 2017. évi CL. törvénnyel (Art.). A rendszert a Nemzeti Adó- és Vámhivatal (NAV) 2024 januárjában indította el, és a jogszabályi környezet folyamatosan szigorodik a teljes digitális átállás irányába.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=az-eáfa-bevallás-benyújtásának-módjai>Az eÁFA-bevallás benyújtásának módjai<a href=#az-eáfa-bevallás-benyújtásának-módjai class=hash-link aria-label="Direct link to Az eÁFA-bevallás benyújtásának módjai" title="Direct link to Az eÁFA-bevallás benyújtásának módjai" translate=no>​</a></h3>
+<p>Az adózók az ÁNYK 2027.01.01/2028.01.01-es kivezetése után két különböző csatornán keresztül teljesíthetik áfabevallási kötelezettségüket, amelyeket a törvény egyenrangúként kezel:</p>
+<ul>
+<li class="">
+<p>eÁFA webes felület: Elsősorban mikro- és kisvállalkozásoknak készült. A NAV által összeállított bevallási tervezetet a felhasználók a NAV eÁFA portálján ellenőrizhetik, módosíthatják és hagyhatják jóvá.</p>
+</li>
+<li class="">
+<p>eÁFA gép-gép (M2M) kapcsolat: A nagyobb adatforgalmú vállalatok és ERP-rendszerek (vállalatirányítási szoftverek) közvetlenül, strukturált adatformátumban (XML) kommunikálnak a NAV szerverével.</p>
+</li>
+</ul>
+<p>2028.01.01-től a korábban használt ÁNYK (Általános Nyomtatványkitöltő) program ÁFA bevallás benyújtására már nem használható.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=a-megvalósításról-dióhéjban>A megvalósításról dióhéjban<a href=#a-megvalósításról-dióhéjban class=hash-link aria-label="Direct link to A megvalósításról dióhéjban" title="Direct link to A megvalósításról dióhéjban" translate=no>​</a></h3>
+<p>MultiSoft elkészítette az eÁFA M2M (gép-gép) interfészét a Business Centralban.</p>
+<p>Ennek keretében lehetővé tesszük:</p>
+<ul>
+<li class="">
+<p>eÁFA adókódok törzsének letöltését</p>
+</li>
+<li class="">
+<p>ÁFA-mátrix sorokhoz adókódok beállítását</p>
+</li>
+<li class="">
+<p>ÁFA-tételeknél megjelennek az adókódok a fenti beállítás alapján</p>
+</li>
+<li class="">
+<p>ÁFA analitika kigyűjtése külön táblába</p>
+</li>
+<li class="">
+<p>ÁFA analitika és mellékletek-csatolmányok beküldése eÁFA rendszerbe</p>
+</li>
+<li class="">
+<p>ÁFA bevallás beküldése eÁFA rendszerbe</p>
+</li>
+<li class="">
+<p>analitika és bevallás állapotának, hibaüzeneteinek lekérdezése eÁFA rendszerből</p>
+</li>
+<li class="">
+<p>bevallás exportálását excelbe, mely beolvasható az eÁFA Tool programba, amit a NAV adott ki.</p>
+</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=regisztráció-az-adóhatóság-honlapján>Regisztráció az adóhatóság honlapján<a href=#regisztráció-az-adóhatóság-honlapján class=hash-link aria-label="Direct link to Regisztráció az adóhatóság honlapján" title="Direct link to Regisztráció az adóhatóság honlapján" translate=no>​</a></h3>
+<p>A Beállítások fejezetben részletesen is szólunk a hitelesítéshez használt úgynevezett technikai felhasználó adatairól. Ezekhez az adatokhoz a regisztráció során jutunk hozzá. A NAV Felhasználókezelőben már létező technikai felhasználó az eÁFA-ban is használható.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=eáfa-beállítása>eÁFA beállítása<a href=#eáfa-beállítása class=hash-link aria-label="Direct link to eÁFA beállítása" title="Direct link to eÁFA beállítása" translate=no>​</a></h2>
+<p>Az eÁFA összes beállítása és funkciói az eÁFA adminisztrációja menüpontban található meg. A keresőben egyedül az eÁFA adminisztrációja menüpont található meg.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image221-ca985a19a267a06a414d50c977b26a20.png width=507 height=335 class=img_ev3q /></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=beállítás-ablak>Beállítás ablak<a href=#beállítás-ablak class=hash-link aria-label="Direct link to Beállítás ablak" title="Direct link to Beállítás ablak" translate=no>​</a></h3>
+<p>Az eÁFA adminisztrációja oldalon kattintsuk a Beállítások gombra, vagy a Beállítás csempére.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image222-4983c8cbda28b6921dc94185b1846483.png width=1192 height=822 class=img_ev3q /></p>
+<p>Az eÁFA beállítások Általános lapján látható mezők értelmezése az alábbi.</p>
+<table><thead><tr><th>eÁFA engedélyezve<th>Ha szeretné használni az interfészt, állítsa igenre a mezőt. Nem esetén bizonyos funkciók nem működnek.<tbody><tr><td>Adószámunk<td>A vállalat adószámának első 8 karaktere<tr><td>Bevallás gyakorisága<td>Alapértelmezett érték. Új bevallás létrehozásakor automatikusan az itt kiválasztott értékkel töltődik a bevalláson a Bevallás gyakorisága mező. Értékei: éves, negyedéves, havi.<tr><td>Bevallás számozása<td>Az új bevallások számozási körből kapnak számot. Adja meg itt a használandó számozási kört.<tr><td>Másodl. kimutatási pénznem használata<td>Az áfabevallás magyar forintban történik. Ha a főkönyvi könyvelés pénzneme forint, a mezőt nemre állítsa. Amennyiben a főkönyvi könyvelés pénzneme nem forint (hanem pl. EUR), és a forint be van állítva, mint másodlagos/jelentési pénznem, akkor állítsa a mezőt igenre, hogy a bevallás forintban történjen.<tr><td>Bizonylatszám módosítása az analitikában<td>Ha igenre van állítva, a bejövő számlák (számla bizonylattípus, beszerzési áfatétel) áfa analitika sorainak bizonylatszáma külön oldalon módosítható. Az áfa analitika többi adata nem módosítható.<tr><td>Hiányzó adószám figyelmeztetés beszerzéskor<td>Ha igenre van állítva, beszerzési számla könyvelésekor a rendszer ellenőrzi a szállító adószámának meglétét. Hiba esetén a könyvelés leáll.</table>
+<p>A NAV kapcsolat lapon található mezők látható mezők értelmezése az alábbi:</p>
+<table><thead><tr><th>Küldés éles rendszerbe<th>Igen esetén az eÁFA éles rendszerébe küldjük az adatokat, nem esetén a tesztrendszerbe.<tbody><tr><td>Éles rendszer technikai felhasználó neve<td>A NAV éles rendszerével való kommunikációhoz szükséges technikai felhasználó neve.<tr><td>Éles rendszer technikai felhasználó jelszava<td>A NAV éles rendszerével való kommunikációhoz szükséges technikai felhasználó jelszava<tr><td>Éles rendszer technikai felhasználó aláírókulcsa<td>A NAV éles rendszerével való kommunikációhoz szükséges technikai felhasználó aláírókulcsa.<tr><td>Éles rendszer technikai felhasználó cserekulcsa<td>A NAV éles rendszerével való kommunikációhoz szükséges technikai felhasználó cserekulcsa.<tr><td>Teszt rendszer technikai felhasználó neve/jelszava/kulcsai<td>A NAV teszt rendszerével való kommunikációhoz szükséges technikai felhasználó adatai</table>
+<p>Az Adókódok lapon található mezők látható mezők értelmezése az alábbi:</p>
+<table><thead><tr><th>Fizetendő adót növelő tétel adókódja<th>Az áthárított adót tartalmazó számla módosításával, érvénytelenítésével összefüggésben a levonható adó utólagos csökkenése miatt fizetendő adó adókódja, Áfa tv. 153/C alapján. Ahhoz, hogy be tudjuk állítani, előbb le kell tölteni az adókódokat. (Javasolt beállítás: MP31)<tbody><tr><td>Hiányzó adókód figyelmeztetés könyveléskor<td>Ha igenre van állítva, értékesítési vagy beszerzési áfatétel könyvelésekor a rendszer ellenőrzi, hogy az áfaügylet- és áfatermékkönyvelési csoport kombinációhoz be van-e állítva az áfa teljesítési dátumán érvényes eÁFA standard adókód (a tétel típusától függően értékesítési vagy beszerzési). Ha nincs, a könyvelés folytatásához megerősítés szükséges; felhasználói felület nélkül a könyvelés hibával leáll. Nem esetén nincs figyelmeztetés.<tr><td>Hibás adókód figyelmeztetés könyveléskor<td>Ha igenre van állítva, értékesítési vagy beszerzési áfatétel könyvelésekor a rendszer az áfakönyvelési csoport kombinációhoz beállított eÁFA standard adókódot ellenőrzi az adókód-katalógus alapján: értékesítésnél fizetendő, beszerzésnél visszaigényelhető adókód szükséges, a se nem fizetendő, se nem visszaigényelhető adókóddal pedig nem könyvelhető áfaösszeg. Ha a paraméterezés helyes és a tételnek van áfaösszege, azt is ellenőrzi, hogy az (első) adókódhoz tartozik-e áfaösszeg sor a bevallási sor adatok között. Ha valamelyik ellenőrzés nem teljesül, a könyvelés folytatásához megerősítés szükséges; felhasználói felület nélkül a könyvelés hibával leáll. Nem esetén nincs figyelmeztetés.</table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=adókódok>Adókódok<a href=#adókódok class=hash-link aria-label="Direct link to Adókódok" title="Direct link to Adókódok" translate=no>​</a></h3>
+<p>Az eÁFA adókódok a NAV által bevezetett standard adókódok, amelyek meghatározzák, hogy egy bizonylati tétel az áfabevallás mely sorába kerüljön. Az eÁFA rendszerben ezek a kódok egységesek, és az áfaanalitika alapját képezik.</p>
+<p>Az adókódokat az interfészen keresztül kell letölteni. Az adókódok érvényessége dátumhoz kötött, ezért változás esetén meg kell ismételni a letöltést. A letöltés nincs időzítve, manuálisan indítható.</p>
+<p>Az adókódokat az eÁFA adminisztrációja lapon az Adókódok gombbal érhetjük el. Letölteni az Adókód katalógus lekérése gomb megnyomásával lehet.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image223-77192b74d0131bfb8fd1f2db2038f5c5.png width=1001 height=852 class=img_ev3q /></p>
+<p>A fő kódtípusok:</p>
+<p>MPxxx – Fizetendő áfa fősor (Main Payable)</p>
+<p>DPxxx – Fizetendő áfa részletező sor (Detailed Payable)</p>
+<p>MDxxx – Visszaigényelhető áfa fősor (Main Deductible)</p>
+<p>DDxxx – Visszaigényelhető áfa részletező sor (Detailed Deductible)</p>
+<p>DHxxx – Kiemelő/részletező sor (Detailed Highlight)</p>
+<p>Az, hogy egy adókód fizetendő és/vagy visszaigényelhető áfát jelöl, a Befizetendő adókód és a Visszaigényelhetó adókód mezőből is látszódik. A kötelező pótlap mezőben látszik, hogy mely adókódoknál kötelező melléklapot is tölteni. A bevallási sor adatok száma mezőn lefúrva látható, hogy adott adókód mely áfabevallási sorhoz tartozik, és milyen adatot vár (pl. alap, áfa összeg). Ez nagyon fontos a paraméterezés szempontjából.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image224-511254579056dc86c2ffff16dd7a6ee5.png width=1018 height=287 class=img_ev3q /></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=áfakönyvelés-mátrix--adókódok-hozzárendelése>Áfakönyvelés mátrix – adókódok hozzárendelése<a href=#áfakönyvelés-mátrix--adókódok-hozzárendelése class=hash-link aria-label="Direct link to Áfakönyvelés mátrix – adókódok hozzárendelése" title="Direct link to Áfakönyvelés mátrix – adókódok hozzárendelése" translate=no>​</a></h3>
+<p>Az eÁFA standard adókódok helyes beállítása kiemelt jelentőségű, mivel ezek határozzák meg, hogy az egyes tranzakciók az áfabevallás megfelelő soraiban jelenjenek meg. A hibás adókód-megfeleltetés téves bevallási adatokat, validációs hibákat, eltéréseket és adókockázatot eredményezhet. Az eÁFA rendszer az adókódok alapján készíti el az áfaanalitikát, végzi el az ellenőrzéseket és állítja össze a bevallástervezetet.</p>
+<p>A NAV standard adókódok kiválasztása és szakmai megfeleltetése az ügyfél adózási és számviteli ismereteit igényli, ezért annak helyességéért az ügyfél, illetve az általa kijelölt főkönyvelő vagy adószakértő felelős. A bevezető partner a rendszer technikai beállításában és a kódok rögzítésében nyújt támogatást, azonban az alkalmazandó adókódok szakmai megfelelőségének jóváhagyása az ügyfél feladata és felelőssége.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image225-bea94eb02eebf5cf11f0bbfc048f1163.png width=978 height=519 class=img_ev3q /></p>
+<p>Az Áfakönyvelési mátrixban rekordonként két adókódot lehet beállítani:</p>
+<p><strong>Értékesítési adókód</strong>: Eladás típusú áfatételeknél az itt beállított adókódot használjuk. Ilyet könyvelünk, amikor eladási számlát/jóváírást, előlegszámlát/jóváírást, szervizszámlát/jóváírást könyvelünk, illetve főkönyvi naplóban Főkönyvi könyveléstípus=Eladás értékkel könyvelünk tételt.</p>
+<p><strong>Beszerzési adókód</strong>: Beszerzés típusú áfatételeknél az itt beállított adókódot használjuk. Ilyet könyvelünk, amikor beszerzési számlát/jóváírást könyvelünk, illetve főkönyvi naplóban Főkönyvi könyveléstípus=Beszerzés értékkel könyvelünk tételt.</p>
+<p>Az adókódokat nem közvetlenül az áfamátrixba írjuk be, hanem a mezőt lenyitva egy mögöttes táblába (eÁFA Standard adókódok) jutunk és itt adhatjuk meg az adott Áfa-ügyletkönyvelési—és Áfa-termékkönyvelési csoport kombinációhoz tartozó beszerzési és értékesítési adókódot, valamint az érvényesség kezdő és végdátumát. Az érvényességet az áfatétel áfateljesítési dátumához fogjuk viszonyítani az eÁFA analitika kigyűjtésekor. Amikor a NAV kiadja a következő évre érvényes adókódokat, és azokat letöltjük, a változatlan kódok automatikusan bekerülnek ide a következő évre szóló érvényességgel.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image226-cfb7b7b50667687536c7970e3dfb91ea.png width=849 height=219 class=img_ev3q /></p>
+<p>Ha változik az adókód, ne a meglévő rekordot írjuk át, hanem vegyünk föl egy új sort.</p>
+<p>Visszatérve az áfamátrixba, néhány további lokalizációs mező is befolyásolja az eÁFA bevallásunkat:</p>
+<p><strong>Az áfaanalitikában nem szerepel</strong>: a bepipált Áfa-ügyletkönyvelési—és Áfa-termékkönyvelési csoport kombinációval könyvelt tételeket nem gyűjtjük ki az eÁFA analitikába, tehát az eÁFA bevallásban nem fognak szerepelni. Emiatt az így megjelölt sorokon felesleges adókódot beállítani. (Utólag is beállítható)</p>
+<p><strong>Szerepel a fordított áfabevallásban</strong>: Az Áfa tv. 6/A. és 6/B. számú mellékletében felsorolt termékek fordított adózás keretében történő beszerzései és értékesítései csak akkor jelennek meg a 07-es vagy 08-as melléklapon, ha a tranzakció olyan Áfa-ügyletkönyvelési és Áfa-termékkönyvelési csoport kombinációval került könyvelésre, amelynél ez a jelölő be van állítva. A helyes kimutatás további feltétele, hogy az érintett termékhez a megfelelő VTSZ-szám, valamint nettó súly is rögzítésre kerüljön. (Utólag is beállítható) A számlasor típusa lehet cikk, erőforrás vagy főkönyvi számla is. Az így megjelölt rekordhoz olyan adókódot kell kiválasztani, amelyben szerepel a 07-es vagy a 08-as melléklap kódja (PG07 vagy PG08) is, pl. beszerzési: MP29 DP101 MD66 PG08 VV, értékesítési: MP04 DP100 PG07 VV.</p>
+<p><strong>Hibrid vetőmag</strong>: Ezt a jelölőt kizárólag olyan ÁFA-könyvelési beállításoknál alkalmazza, ahol a „Szerepel a fordított áfabevallásban” mező is be van jelölve. Amennyiben az Áfa tv. 6/A. számú mellékletében felsorolt vetőmagok beszerzése vagy értékesítése történik, és a termék hibrid vetőmagnak minősül, a tranzakciót olyan Áfa-ügyletkönyvelési és Áfa-termékkönyvelési csoport kombinációval kell könyvelni, amelynél ez a jelölő be van állítva. (Utólag is beállítható)</p>
+<p><strong>VPOP-tranzakció</strong>: Jelölje meg azokat a kombinációkat, melyeket vámhatározat könyvelésére használ. Hatására a könyvelt tétel bizonylattípusa importhatározat lesz (és nem számla), még akkor is, ha a vámhatározatot a Beszerzési számla menüpontban könyvelte le.</p>
+<p><strong>7%-os mezőgazdasági kompenzációs felár</strong>: Jelölje meg azokat a kombinációkat, melyeket 7%-os mezőgazdasági kompenzációval kapcsolatos felvásárlások könyvelésére használ (Áfa tv. 7. számú melléklet I. rész B. pontja és II. része). Hatására a könyvelt tétel bizonylattípusa egyéb lesz (és nem számla), még akkor is, ha a felvásárlási jegyet a Beszerzési számla menüpontban könyvelte le.</p>
+<p><strong>12%-os mezőgazdasági kompenzációs felár</strong>: Jelölje meg azokat a kombinációkat, melyeket 12%-os mezőgazdasági kompenzációval kapcsolatos felvásárlások könyvelésére használ (Áfa tv. 7. számú melléklet I. rész A. pontja). Hatására a könyvelt tétel bizonylattípusa egyéb lesz (és nem számla), még akkor is, ha a felvásárlási jegyet a Beszerzési számla menüpontban könyvelte le.</p>
+<p><strong>Alapértelmezett bizonylattípus (naplós könyvelés)</strong>: főkönyvi naplóban könyveléshez megadhatja az alapértelmezett bizonylattípust, pl. nyugta, vagy pénztárgép napi zárás</p>
+<p>Tanácsok az adókódok beállításához:</p>
+<ul>
+<li class="">
+<p>Az adókódot lehetséges a tétel könyvelése után beállítani, hiánya a könyvelést nem akadályozza.</p>
+</li>
+<li class="">
+<p>Figyeljünk az adókód listában a Befizetendő adókód és a Visszaigényelhető adókód mezőre: értékesítési adókódnak fizetendő, beszerzési adókódnak visszaigényelhető adókódot válasszunk.</p>
+</li>
+<li class="">
+<p>Ha az adott ÁFA-ügyletkönyvelési és ÁFA-termékkönyvelési csoport kombináció használatakor a könyvelés ÁFA összeget is eredményez, akkor olyan eÁFA adókódot kell választani, amely alkalmas ÁFA összeg bevallására. Ennek ellenőrzéséhez az Adókód katalógusban vizsgálja meg a „Bevallási sor adatok száma” mezőn keresztül elérhető bevallási sorokat, és győződjön meg arról, hogy a kapcsolódó fősorhoz VAT_AMOUNT mezőtípusú rekord is tartozik.</p>
+</li>
+<li class="">
+<p>Ha egy áfakönyvelési csoport kombinációnál változik az adókód, ne a meglévő rekordot írjuk át, hanem vegyünk föl új sort az új érvényességi kezdődátummal, a régi sorra pedig írjuk be az érvényesség végdátumát. Így a korábbi időszakok analitikája nem változik.</p>
+</li>
+<li class="">
+<p>Fordított adózású kombinációhoz (Szerepel a fordított áfabevallásban) olyan adókódot válasszunk, amelyben szerepel a PG07 vagy PG08 melléklapkód, különben hibás lesz a bevallás.</p>
+</li>
+<li class="">
+<p>A beállítás ellenőrzésére kapcsoljuk be az eÁFA beállítások Adókódok lapján a Hiányzó adókód figyelmeztetés könyveléskor és a Hibás adókód figyelmeztetés könyveléskor mezőt.</p>
+</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=könyvelés-és-az-áfatételek-eáfa-adatai>Könyvelés és az áfatételek eÁFA adatai<a href=#könyvelés-és-az-áfatételek-eáfa-adatai class=hash-link aria-label="Direct link to Könyvelés és az áfatételek eÁFA adatai" title="Direct link to Könyvelés és az áfatételek eÁFA adatai" translate=no>​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=az-áfatételek-új-mezői>Az áfatételek új mezői<a href=#az-áfatételek-új-mezői class=hash-link aria-label="Direct link to Az áfatételek új mezői" title="Direct link to Az áfatételek új mezői" translate=no>​</a></h3>
+<p>Az eÁFA bővítmény az áfatételeken (Áfatételek lista) a következő mezőket jeleníti meg:</p>
+<p><strong>eÁFA Dokumentum típusa</strong>: a könyvelés során automatikusan töltődik. Számla és jóváírás könyvelésekor alapesetben Számla. Ha az áfakönyvelési beállításban be van jelölve a VPOP-tranzakció, beszerzésnél Import határozat lesz. Ha a 7%-os vagy 12%-os mezőgazdasági kompenzációs felár be van jelölve, beszerzésnél Egyéb lesz. Főkönyvi naplóból könyvelt tételnél a napló sorának bizonylattípusa kerül át. Ha a mező üres, az analitikában Egyéb típussal szerepel a tétel.</p>
+<p><strong>Értékesítési adókód és Beszerzési adókód</strong>: nem tárolt mezők. Az áfatétel áfateljesítési dátumán érvényes, az eÁFA Standard adókódok táblában beállított adókódot mutatják, ezért az utólag beállított adókód is azonnal látszik.</p>
+<p><strong>Importőr adószám</strong>: vámhatározat könyvelésekor a beszerzési bizonylatról kerül át (lásd lejjebb).</p>
+<p><strong>eÁFA bevallásból kihagyva</strong>: ha igenre van állítva, a tétel nem kerül be az eÁFA analitikába.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image227-15b4a551a0770465def895d4676661e4.png width=1028 height=565 class=img_ev3q /></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=főkönyvi-napló-alapértelmezett-bizonylattípus>Főkönyvi napló: alapértelmezett bizonylattípus<a href=#főkönyvi-napló-alapértelmezett-bizonylattípus class=hash-link aria-label="Direct link to Főkönyvi napló: alapértelmezett bizonylattípus" title="Direct link to Főkönyvi napló: alapértelmezett bizonylattípus" translate=no>​</a></h3>
+<p>Főkönyvi naplóból könyvelt áfás tételnél (ahol a Főkönyvi könyveléstípus Eladás vagy Beszerzés) az eÁFA Dokumentum típusa mező kitöltése kötelező, különben a könyvelés hibával leáll. A mező alapértéke a naplólap beállításaiban (Alapértelmezett bizonylattípus (naplós könyvelés) mező) vagy az áfakönyvelési mátrixban adható meg, így nem kell soronként kitölteni. Értékei: Számla, Nyugta, Import határozat, Pénztárgép napi zárás, Egyéb.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image228-561d4b98931cac4662d97362c0320881.png width=929 height=336 class=img_ev3q /></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=szállítók-és-vevők-adatai>Szállítók és vevők adatai<a href=#szállítók-és-vevők-adatai class=hash-link aria-label="Direct link to Szállítók és vevők adatai" title="Direct link to Szállítók és vevők adatai" translate=no>​</a></h3>
+<p>Az analitika partneradatai (adószám, közösségi adószám, harmadik országbeli adószám, partner státusza) a vevő-, illetve szállítókarton alapján töltődnek. A szállítókartonon az eÁFA bővítmény három mezőt ad hozzá:</p>
+<p><strong>Magánszemély</strong>: igen esetén a partner státusza az analitikában Magánszemély lesz. A neve ilyenkor nem kerül be az analitikába.</p>
+<p><strong>Adószám nélkül</strong>: igen esetén a partner státusza Egyéb lesz, és a hiányzó adószám nem okoz hibát.</p>
+<p><strong>Áfaalanyiság típusa</strong>: Belföldi, EU vagy Harmadik ország. Belföldi esetén a partner státusza Belföldi adóalany lesz. Alapértelmezett érték a Belföldi</p>
+<p><img decoding=async loading=lazy src="data:image/png;base64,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" width=389 height=105 class=img_ev3q /></p>
+<p>Amikor az eÁFA fejlesztés bekerül a rendszerébe, az Áfaalanyiság típusa mező értéke Belföldi lesz minden meglévő szállítónál. Mielőtt használatba veszi az eÁFA modult, a meglévő szállítóknál állítsa be a fenti mezőket helyesen.</p>
+<p>A vevőkartonon a lokalizáció azonos célú mezői (Magánszemély, Adószám nélkül, Áfaalanyiság típusa) használatosak. Vámhatározatnál, illetve partner nélküli tételnél a partner státusza Nem elérhető lesz.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=ellenőrzések-könyveléskor>Ellenőrzések könyveléskor<a href=#ellenőrzések-könyveléskor class=hash-link aria-label="Direct link to Ellenőrzések könyveléskor" title="Direct link to Ellenőrzések könyveléskor" translate=no>​</a></h3>
+<p>Ha az eÁFA engedélyezve van, a bővítmény könyveléskor a következőket ellenőrzi:</p>
+<p><strong>Szállító adószáma</strong>: ha az eÁFA beállításokban be van kapcsolva a Hiányzó adószám figyelmeztetés beszerzéskor, belföldi vagy EU-s szállító beszerzési számláján kötelező az adószám, kivéve ha a szállítón be van jelölve az Adószám nélkül mező.</p>
+<p><strong>Nettó súly fordított adózásnál</strong>: ha a sor fordított adózású (Szerepel a fordított áfabevallásban) kombinációval könyvelődik, a VTSZ-szám fordított adózású termékcsoportba tartozik, és a termék nem hibrid vetőmag, a sor nettó súlya nem lehet 0, mert a 07-es és 08-as melléklapra a mennyiség a nettó súly és a mennyiség szorzatából kerül.</p>
+<p><strong>Adókód</strong>: a Hiányzó adókód és a Hibás adókód figyelmeztetés a Beállítás ablak fejezetben leírtak szerint működik.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=vámhatározat-könyvelése>Vámhatározat könyvelése<a href=#vámhatározat-könyvelése class=hash-link aria-label="Direct link to Vámhatározat könyvelése" title="Direct link to Vámhatározat könyvelése" translate=no>​</a></h3>
+<p>Vámhatározat könveléséhez az ÁFA mátrixban olyan kombinációra van szükség, amelynél az Áfa% ki van töltve a helyes ÁFA kulccsal (27), az Áfaszámítás módja Csak áfa, Előzetesen felszámított áfa számla az import áfa főkönyvi számla és a VPOP tranzakció igenre van állítva.</p>
+<p>A szállító VPOP-hoz olyan szállítókönyvelési csoport van beállítva, amely a 465… számlára könyvel.</p>
+<p>Beszerzési számlán a VPOP szállítót és az előbb beállított áfaügylet- és áfatermékkönyvelési csoport kombinációt kell használni. A főkönyvi számla az áfa számla. A keletkező áfatételben az áfaalap 0 lesz a Csak áfa beállítás miatt, de ez nem probléma, az eÁFA analitikában az áfakulcs alapján számolunk hozzá áfaalapot. Ha a közvetett vámjogi képviselő engedményezés alapján gyakoroljuk a levonási jogot, a beszerzési rendelésen vagy számlán töltsük ki az Importőr adószám mezőt: az importáló adószámának első 8 karakterét (törzsszámát). Az érték az áfatételre, onnan az analitikába kerül.</p>
+<p>A vállalat VPID-számát (vámazonosító számát) a Vállalat adatai oldalon, a VPID-szám mezőben adhatjuk meg. Új bevallás létrehozásakor innen töltődik a bevallás VPID-szám mezője.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=részben-le-nem-vonható-áfa>Részben le nem vonható áfa<a href=#részben-le-nem-vonható-áfa class=hash-link aria-label="Direct link to Részben le nem vonható áfa" title="Direct link to Részben le nem vonható áfa" translate=no>​</a></h3>
+<p>Részben le nem vonható áfáról akkor beszélünk, ha egy beszerzés áfájának csak egy része vonható le (például a telefonszámla áfájának 70%-a levonható, 30%-a nem). Az eÁFA analitikában az ilyen tételt EGY tételként kell jelenteni: a teljes adóalappal, a teljes áfával, valamint a levonási hányadossal és a ténylegesen levont összeggel.</p>
+<p>A Business Centralban erre két módszer létezik:</p>
+<p><strong>A) Kétsoros módszer (BC21 és korábbi verziók)</strong></p>
+<p>A BC22 előtti verziókban a Microsoftnak nincs le nem vonható áfa funkciója. Ezért a tételt két beszerzési sorra bontva könyvelik: az egyik sor a levonható részt, a másik a le nem vonható részt tartalmazza, és a két sor különböző áfa kombinációval könyvelődik. Az eÁFA kiegészítés a két sort összekapcsolja, és az analitikában egy tételként jelenti.</p>
+<p><strong>B) A Microsoft le nem vonható áfa funkciója (BC22 és újabb verziók)</strong></p>
+<p>A tételt egy sorban rögzítik, a le nem vonható százalékot az áfa beállítás tartalmazza, és a BC maga osztja meg az áfát levonható és le nem vonható részre. Az eÁFA kiegészítés ezt az adatot olvassa ki az áfatételből.</p>
+<p>Fontos: 100%-ban le nem vonható áfához egyik itt leírt módszert se használja. A teljesen le nem vonható tételeket külön áfa kombinációval kell könyvelni, amelyben nincs bekapcsolva a le nem vonható áfa funkcionalitás, és az áfa kulcs 0%-os.</p>
+<p><strong>Új bizonylatokhoz:</strong></p>
+<ul>
+<li class="">
+<p>BC21-ben és korábban: a kétsoros módszert kell használni.</p>
+</li>
+<li class="">
+<p>BC22-től: a Microsoft funkcióját kell használni. A kétsoros módszer itt csak a frissítés előtt rögzített vagy könyvelt bizonylatokhoz (nyitott bizonylatok, régi számlák másolatai, önellenőrzés) marad meg.</p>
+</li>
+</ul>
+<p>A kétsoros módszer (BC21 és korábbi verziók)</p>
+<p>Beállítás</p>
+<p>Áfakönyvelési beállítás (áfa mátrix):</p>
+<p>A le nem vonható részhez külön áfa kombináció kell (például BELF - 27LNV), amelynek: az áfaszámítás módja "Normál áfa" vagy "Fordított adózás", az áfa %-a megegyezik a levonható részhez használt kombináció áfa %-ával (például 27%), az előzetesen felszámított áfa főkönyvi számlája költség/ráfordítás számla (5-ös vagy 8-as számlaosztály), mert ennek az áfának nincs levonási joga. Ezen a kombináción kapcsolja be a "Részben le nem vonható ÁFA" jelölőt.</p>
+<p>A levonható részhez a szokásos (teljesen levonható) áfa kombinációt használja (például BELF - 27), ezen a jelölőt NEM kell bekapcsolni.</p>
+<p>Adókód: A jelölt (le nem vonható részt könyvelő) kombinációhoz nem kell standard adókódot beállítani. Az analitikában a tétel a levonható rész kombinációjának adókódjával szerepel. A jelölt kombinációt könyveléskor a "Hiányzó adókód figyelmeztetés könyveléskor" és a "Hibás adókód figyelmeztetés könyveléskor" ellenőrzés sem vizsgálja.</p>
+<p>A sorokon lévő mező láthatósága: A beszerzési sorokon a "Le nem vonható ÁFA kapcsolódó sora" oszlop csak akkor jelenik meg, ha legalább egy áfa kombináción be van kapcsolva a "Részben le nem vonható ÁFA" jelölő.</p>
+<p>Bizonylat rögzítése:</p>
+<p>A módszer beszerzési számlán, jóváíráson, rendelésen és visszárú rendelésen használható.</p>
+<p>1. Rögzítse a levonható részt egy sorban a szokásos áfa kombinációval (például 52910-es főkönyvi számla, BELF - 27, 25 900 Ft).</p>
+<p>2. Rögzítse a le nem vonható részt egy másik sorban a jelölt áfa kombinációval (például 52910-es főkönyvi számla, BELF - 27LNV, 11 100 Ft).</p>
+<p>3. A le nem vonható rész sorában a "Le nem vonható ÁFA kapcsolódó sora" mezőben válassza ki a levonható rész sorát. A választólista ugyanannak a bizonylatnak a többi sorát mutatja ("Beszerzési sorok" ablak); a sor önmaga nem szerepel benne. A mezőbe a sorszám kerül (például 10000). A levonható rész sorában ezt a mezőt NEM kell kitölteni.</p>
+<p>Egy levonható sorhoz csak egy le nem vonható sor tartozhat (1:1 párosítás). Ha egy számlán több részben le nem vonható tétel van, mindegyikhez külön sorpárt rögzítsen. Ha a számlán teljesen levonható tétel is van ugyanazzal az áfa kombinációval, mint a pár levonható része, az nem gond: a pár sorai könyveléskor nem vonódnak össze más sorokkal.</p>
+<p>A "Le nem vonható ÁFA kapcsolódó sora" mező kitöltésekor a rendszer hibát ad, ha:</p>
+<ul>
+<li class="">
+<p>a sornak nincs típusa (megjegyzéssor), vagy a hivatkozott sornak nincs típusa,</p>
+</li>
+<li class="">
+<p>a sor áfa kombinációján nincs bekapcsolva a "Részben le nem vonható ÁFA" jelölő,</p>
+</li>
+<li class="">
+<p>a sor önmagára hivatkozik,</p>
+</li>
+<li class="">
+<p>a hivatkozott sor nem létezik,</p>
+</li>
+<li class="">
+<p>a hivatkozott sor is le nem vonható áfás (jelölt) kombinációval van rögzítve,</p>
+</li>
+<li class="">
+<p>a két sor áfa %-a vagy áfaszámítási módja eltér,</p>
+</li>
+<li class="">
+<p>a két sor közül csak az egyik kombinációja nem realizált áfás,</p>
+</li>
+<li class="">
+<p>a hivatkozott sorra már egy másik sor hivatkozik,</p>
+</li>
+<li class="">
+<p>(BC22-től) a hivatkozott sor kombinációján a Microsoft le nem vonható áfa funkciója be van kapcsolva</p>
+</li>
+</ul>
+<p>Ha a hivatkozott sort törli, a rá hivatkozó sor mezője automatikusan kiürül.</p>
+<p>Ellenőrzések könyveléskor:</p>
+<p>Beszerzési számla, jóváírás, valamint számlázással könyvelt rendelés és visszárú rendelés esetén, ha az "eÁFA engedélyezve" be van kapcsolva:</p>
+<p>A jelölt kombinációjú soron kötelező a "Le nem vonható ÁFA kapcsolódó sora" mező.</p>
+<ul>
+<li class="">
+<p>A párosított sorokon az előbb említett ellenőrzések újra lefutnak (ha a mező nem a szokásos módon, hanem például bizonylatmásolással töltődött ki).</p>
+</li>
+<li class="">
+<p>A pár két sora csak együtt számlázható: részszámlázásnál mindkét soron legyen kitöltve a "Számlázandó mennyiség".</p>
+</li>
+<li class="">
+<p>(BC22-től) Egy bizonylaton nem lehet egyszerre kétsoros pár és a Microsoft le nem vonható áfa funkcióját használó sor.</p>
+</li>
+</ul>
+<p>A számlaengedmény és a sorengedmény a párosítást nem rontja el, külön engedménykönyvelés esetén sem.</p>
+<p>BC24 és BC25 verzióban: ha a Funkciókezelésben az "Extensible invoice posting engine" funkció nincs bekapcsolva, a párosítás nem jut el az áfatételig, és a könyvelés hibaüzenettel leáll. Ilyenkor kapcsolja be a funkciót, majd könyvelje újra a bizonylatot. (BC21-23-ban és BC26-tól ez nem fordul elő.)</p>
+<p>Nem realizált áfa: A pár két sorának kombinációja vagy mindkettő nem realizált áfás, vagy egyik sem. A kiegyenlítéskor keletkező realizált áfatételek az eredeti (nem realizált) áfatételeken keresztül kapcsolódnak össze, így az analitikában a realizált összeg is egy tételként jelenik meg.</p>
+<p>Bizonylatmásolás, helyesbítő jóváírás, sortörlés:</p>
+<p>A párosítás minden bizonylatmásolásnál átmegy, minden verzióban:</p>
+<ul>
+<li class="">
+<p>"Bizonylat másolása" funkció (nyitott, archivált vagy könyvelt bizonylatból),</p>
+</li>
+<li class="">
+<p>helyesbítő jóváírás, sztornó,</p>
+</li>
+<li class="">
+<p>"Könyvelt bizonylatsorok sztornózása".</p>
+</li>
+</ul>
+<p>Másoláskor a sorok új sorszámot kapnak; a hivatkozás automatikusan az új sorszámra mutat. Ha a hivatkozott sort nem másolja át, a mező üres marad (és a könyveléskori ellenőrzés jelez, ha kell). Hogy a másolat lekönyvelhető-e, azt könyveléskor ellenőrizzük, nem másoláskor.</p>
+<p>A könyvelés eredménye: áfatételek</p>
+<p>A pár mindkét sorából külön áfatétel keletkezik. Az áfatételeken két mező jelzi a párosítást:</p>
+<ul>
+<li class="">
+<p>"Részben le nem vonható ÁFA": mindkét áfatételen igaz,</p>
+</li>
+<li class="">
+<p>"Le nem vonható ÁFA kapcsolódó tétele": csak a le nem vonható rész áfatételén van kitöltve, a levonható rész áfatételének tételszámával.</p>
+</li>
+</ul>
+<p>A könyvelt beszerzési számla- és jóváírássorokon a "Le nem vonható ÁFA kapcsolódó sora" mező megmarad (csak olvasható).</p>
+<p>Az Áfatételek lapon ez a két mező alapból rejtett, testreszabással jeleníthető meg.</p>
+<p>Megjelenés az eÁFA analitikában:</p>
+<p>A párból EGY analitika tétel készül. Minden adat (bizonylatszám, partner, dátumok, adókód stb.) a levonható rész áfatételéből jön, kivéve az összegeket:</p>
+<p>Alap = a két áfatétel alapjának összege</p>
+<p>Összeg = a két áfatétel áfájának összege</p>
+<p>Levonási összeg = a levonható rész áfája</p>
+<p>Levonási hányados = Levonási összeg / Összeg, 4 tizedesre kerekítve</p>
+<p>Példa: 37 000 Ft alap, 27% áfa, ebből 70% levonható</p>
+<p>levonható rész: alap 25 900, áfa 6 993</p>
+<p>le nem vonható rész: alap 11 100, áfa 2 997</p>
+<p>analitika: Alap 37 000, Összeg 9 990, Levonási összeg 6 993, Levonási hányados 0,7000</p>
+<p>Az összegek forintra kerekítve kerülnek az analitikába. Másodlagos kimutatási pénznem használatakor (eÁFA beállítások, "Másodl. kimutatási pénznem használata") ugyanez a másodlagos pénznemű összegekből számolódik.</p>
+<p>Az összevonás a párosított áfatételek adataiból történik, ezért a jelölő későbbi ki- vagy bekapcsolása a már könyvelt tételek analitikáját nem változtatja meg.</p>
+<p>Korlát: a párosítás könyveléskor jön létre, beszerzési bizonylatból. Nem párosodnak:</p>
+<ul>
+<li class="">
+<p>a naplóból könyvelt tételek,</p>
+</li>
+<li class="">
+<p>azok a tételek, amelyeket a funkciót tartalmazó eÁFA verzió telepítése előtt könyveltek.</p>
+</li>
+</ul>
+<p>Ezek a két áfatételt külön analitika tételként jelentik, ezért ilyen esetben az analitikát ellenőrizni kell.</p>
+<p>A Microsoft le nem vonható áfa funkciója (BC22 és újabb verziók)</p>
+<p>Beállítás:</p>
+<p>A funkció a Microsoft szabványos funkciója, a részletes leírása a Microsoft dokumentációjában található. Röviden:</p>
+<ul>
+<li class="">
+<p>Az Áfa beállítása lapon engedélyezze a le nem vonható áfa funkciót (Enable Non-Deductible VAT).</p>
+</li>
+<li class="">
+<p>Az áfakönyvelési beállításban azon a kombináción, amellyel a részben le nem vonható tételeket könyveli, kapcsolja be a "Le nem vonható áfa engedélyezése" (Allow Non-Deductible VAT) mezőt, és adja meg a le nem vonható százalékot (Non-Deductible VAT %).</p>
+</li>
+<li class="">
+<p>A tételt egy sorban rögzíti; a BC a le nem vonható részt a költséggel együtt könyveli, a levonható részt az előzetesen felszámított áfa számlára.</p>
+</li>
+</ul>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image230-366b736794d4261d21186befddd65cc2.png width=1058 height=158 class=img_ev3q /></p>
+<p>Az eÁFA kiegészítésben ehhez nincs külön beállítás. A kombinációhoz a szokásos módon kell standard adókódot rendelni.</p>
+<p>Javaslat: a Microsoft funkcióhoz NE azt a kombinációt használja, amely a kétsoros módszerben a le nem vonható részt könyvelte, és azt sem, amely egy nyitott kétsoros pár levonható része.</p>
+<p>Megjelenés az eÁFA analitikában:</p>
+<p>Részben le nem vonható tétel (a le nem vonható % 0 és 100 között van; "Normál áfa", illetve fordított adózású beszerzés esetén):</p>
+<p>Alap = az áfatétel levonható és le nem vonható alapjának összege</p>
+<p>Összeg = az áfatétel levonható és le nem vonható áfájának összege</p>
+<p>Levonási összeg = a levonható áfa</p>
+<p>Levonási hányados = (100 - le nem vonható %) / 100, 4 tizedesre kerekítve</p>
+<p>Másodlagos kimutatási pénznem használatakor ugyanez a másodlagos pénznemű összegekből számolódik.</p>
+<p>100%-ban le nem vonható tétel ("Normál áfa"): ne használja a le nem vonható áfa funkciót a 100%-ban nem levonható áfára.</p>
+<p>A két módszer kapcsolata</p>
+<p>Melyik verzióban mi használható?</p>
+<table><thead><tr><th style=text-align:left><th><strong>BC21 és korábban</strong><th><strong>BC22 és újabb</strong><tbody><tr><td style=text-align:left>Kétsoros módszer, új bizonylat<td>igen (ez az egyetlen)<td>nem javasolt, a mezők rejtettek<tr><td style=text-align:left>Kétsoros módszer, régi bizonylat<td>igen<td>igen (nyitott bizonylat, másolat)<tr><td style=text-align:left>Kétsoros párok az analitikában<td>igen<td>igen (önellenőrzés is)<tr><td style=text-align:left>Microsoft le nem vonható áfa<td>nem létezik<td>igen (ez a javasolt)</table>
+<p>A "Részben le nem vonható ÁFA" jelölő BC22-től is bekapcsolható, mert a régi módon könyvelt számlát bizonylatmásolással újra kell tudni könyvelni. BC22-től azonban a kétsoros módszer mezői alapból rejtettek.</p>
+<p>A két módszer nem keveredhet:</p>
+<p>Az eÁFA analitika egy tételt csak az egyik módszer szerint tud helyesen jelenteni, ezért a rendszer nem engedi a két módszer keverését (a könyveléskori ellenőrzések itt is csak bekapcsolt "eÁFA engedélyezve" mellett futnak):</p>
+<ul>
+<li class="">
+<p>Egy beszerzési bizonylaton nem lehet egyszerre kétsoros pár és olyan sor, amelynek kombinációján a "Le nem vonható áfa engedélyezése" be van kapcsolva. -> könyvelési hiba</p>
+</li>
+<li class="">
+<p>A pár levonható sorának kombinációján nem lehet bekapcsolva a "Le nem vonható áfa engedélyezése". -> hiba a sor kitöltésekor és könyveléskor</p>
+</li>
+<li class="">
+<p>Ha egy kombináción a "Részben le nem vonható ÁFA" és a "Le nem vonható áfa engedélyezése" is be van kapcsolva, az ezt a kombinációt használó beszerzési sorok nem könyvelhetők.</p>
+</li>
+<li class="">
+<p>Ha egy párosított áfatétel Microsoft szerinti le nem vonható százalékot is tartalmaz, az analitika kigyűjtése hibával leáll.</p>
+</li>
+</ul>
+<p>Verziófrissítés (BC21 -> BC22 vagy újabb): Mi történik a régi adatokkal</p>
+<p>A kétsoros módszer mezői és logikája minden verzióban megvannak, ezért tételes upgrade-kor semmi nem vész el:</p>
+<ul>
+<li class="">
+<p>Áfakönyvelési beállítás: a "Részben le nem vonható ÁFA" jelölők megmaradnak.</p>
+</li>
+<li class="">
+<p>Nyitott bizonylatok (például előleges rendelés, amelynek végszámlája még nincs lekönyvelve): a párosítás megmarad, és a bizonylat a régi módon lekönyvelhető, ha a pár kombinációin nincs bekapcsolva a Microsoft "Le nem vonható áfa engedélyezése".</p>
+</li>
+<li class="">
+<p>Könyvelt számla- és jóváírássorok: a "Le nem vonható ÁFA kapcsolódó sora" mező megmarad.</p>
+</li>
+<li class="">
+<p>Áfatételek: a párosítás megmarad. A frissítés előtti időszakokra készített analitika (például önellenőrzés) a párokat továbbra is egy tételként jelenti.</p>
+</li>
+<li class="">
+<p>Régi számla újrakönyvelése: a régi módon könyvelt számla helyesbítő jóváírással vagy bizonylatmásolással lemásolható, a párosítás átmegy, és a másolat lekönyvelhető. Ha a másolathoz olyan kombináció kell, amelyen a jelölő nincs bekapcsolva, az BC22-től is bekapcsolható.</p>
+</li>
+</ul>
+<p>Javasolt eljárás frissítés után:</p>
+<ol>
+<li class="">
+<p>A régi, jelölt kombinációkat hagyja meg változatlanul (a jelölő maradjon bekapcsolva), mert a régi számlák másolatai ezekkel könyvelhetők. Ne kapcsolja rajtuk be a "Le nem vonható áfa engedélyezése" mezőt.</p>
+</li>
+<li class="">
+<p>A Microsoft funkcióhoz lehetőleg új áfa kombinációt hozzon létre, vagy olyat használjon, amely nem része egyetlen nyitott kétsoros párnak sem.</p>
+</li>
+<li class="">
+<p>Új bizonylatokon a részben le nem vonható tételt egy sorban, a Microsoft funkcióval rögzítse.</p>
+</li>
+<li class="">
+<p>Egy bizonylaton belül ne keverje a két módszert.</p>
+</li>
+</ol>
+<p>Ha egy jelölt kombinációt mégis ki akar kapcsolni: a már könyvelt párok analitikáját ez nem érinti, de azok a nyitott bizonylatok és másolatok, amelyek ezt a kombinációt le nem vonható részként használják, így nem lesznek lekönyvelhetők.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=könyvelt-bizonylat-kihagyása-az-eáfa-bevallásból>Könyvelt bizonylat kihagyása az eÁFA bevallásból<a href=#könyvelt-bizonylat-kihagyása-az-eáfa-bevallásból class=hash-link aria-label="Direct link to Könyvelt bizonylat kihagyása az eÁFA bevallásból" title="Direct link to Könyvelt bizonylat kihagyása az eÁFA bevallásból" translate=no>​</a></h3>
+<p>A könyvelt értékesítési és beszerzési számlán a Tételes áfakimutatás mezőinek módosítása művelettel utólag beállítható az eÁFA bevallásból kihagyva jelölő. A megjelölt bizonylat áfatételei nem kerülnek be a következő analitika kigyűjtésbe, és a sorai sem kerülnek kigyűjtésre a 07-es, 08-as melléklapra.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image231-9f81a87263e60fb62b3b1a38568769c1.png width=1318 height=659 class=img_ev3q /></p>
+<p>Naplóból könyvelt tétel esetén, amikor nincs könyvelt bizonylatunk, az áfa tételekben közvetlenül is bepipálható a eÁFA bevallásból kihagyva mező. De figyeljünk arra, hogy az áfa tételekben közvetlenül csak akkor pipáljuk ezt a mezőt, ha valóban nincs könyvelt számla vagy jóváírás!</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fordított-áfás-termékek-beszerzése-értékesítése-xx65a-07-08-as-lap>Fordított áfás termékek beszerzése-értékesítése (xx65A 07-08-as lap)<a href=#fordított-áfás-termékek-beszerzése-értékesítése-xx65a-07-08-as-lap class=hash-link aria-label="Direct link to Fordított áfás termékek beszerzése-értékesítése (xx65A 07-08-as lap)" title="Direct link to Fordított áfás termékek beszerzése-értékesítése (xx65A 07-08-as lap)" translate=no>​</a></h3>
+<p>Beállítás:</p>
+<p>VTSZ számok</p>
+<p>A VTSZ/SZJ számok menüpontban pipáljuk be a „Szerepel a fordított áfabevallásban” mezőt azoknál a VTSZ-számoknál, melyek beszerzését vagy értékesítését be kell vallani a 07-08-as lapon. Ugyanezeken a rekordokon a „VTSZ csoportkód a fordított adózáshoz” mezőt is ki kell tölteni az ÁFA tv. 6/A és 6/B mellékletében lévő rövidített VTSZ számokkal. Ennek törzsét a mezőt lenyitva a +Új gomb megnyomásával lehet kitölteni, külön a menüben nem található meg.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image232-946d1872509a578f7428824d713ad279.png width=771 height=231 class=img_ev3q /></p>
+<p>Áfa-termékkönyvelési csoportok</p>
+<p>Új áfa-termékkönyvelési csoportokat szükséges létrehozni, melyeket azon termékekhez kell beállítani, melyeket a 07-es és 08-as lapon szerepeltetni kell.</p>
+<p>Az áfakönyvelési mátrix kibővült a „Fordított áfabevallásban szerepel” mezővel. Ezzel a mezővel megjelölt áfa-ügylet és áfa-termék könyvelési csoport kombinációval könyvelt számla és jóváírás sorokat veszi figyelembe a rendszer a 07-08-as lapok kigyűjtésekor.</p>
+<p>A helyes kimutatás további feltétele, hogy az érintett termékhez a megfelelő VTSZ-szám, valamint nettó súly is rögzítésre kerüljön. (Utólag is beállítható) A számlasor típusa lehet cikk, erőforrás vagy főkönyvi számla is. Az így megjelölt rekordhoz olyan adókódot kell kiválasztani, amelyben szerepel a 07-es vagy a 08-as melléklap kódja (PG07 vagy PG08) is, pl. beszerzési: MP29 DP101 MD66 PG08 VV, értékesítési: MP04 DP100 PG07 VV.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=áfaanalitika>Áfaanalitika<a href=#áfaanalitika class=hash-link aria-label="Direct link to Áfaanalitika" title="Direct link to Áfaanalitika" translate=no>​</a></h2>
+<p>Az áfaanalitika az áfabevallási időszak áfatételeiből készül, és az eÁFA bevallás tételes alapját adja. Egy időszakhoz több analitika verzió is készülhet. Így például egy javítás után újra ki lehet gyűjteni a tételeket anélkül, hogy a korábbi verzió elveszne.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=áfabevallási-időszakok>Áfabevallási időszakok<a href=#áfabevallási-időszakok class=hash-link aria-label="Direct link to Áfabevallási időszakok" title="Direct link to Áfabevallási időszakok" translate=no>​</a></h3>
+<p>Az áfaanalitika és a bevallás az áfabevallási időszakhoz kapcsolódik. Az időszakokat az eÁFA adminisztrációja oldalon az Áfabevallási időszakok gombbal érjük el. A listában az eÁFA analitikák száma oszlop mutatja, hány analitika verzió készült az időszakhoz, az eÁFA analitika lista gomb pedig megnyitja az időszak analitikáit.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=új-analitika-létrehozása-és-a-sorok-kigyűjtése>Új analitika létrehozása és a sorok kigyűjtése<a href=#új-analitika-létrehozása-és-a-sorok-kigyűjtése class=hash-link aria-label="Direct link to Új analitika létrehozása és a sorok kigyűjtése" title="Direct link to Új analitika létrehozása és a sorok kigyűjtése" translate=no>​</a></h3>
+<ol>
+<li class="">
+<p>Nyissuk meg az eÁFA adminisztrációja oldalon az eÁFA Analitika csempét, vagy az időszakok listájából az eÁFA analitika lista műveletet.</p>
+</li>
+<li class="">
+<p>Nyomjuk meg az Új gombot, és válasszuk ki az áfabevallási időszakot. A rendszer létrehozza az analitikát a következő szabad verziószámmal (az első verzió 1-es), és megnyitja az ÁFA Analitika kartont.</p>
+</li>
+<li class="">
+<p>Nyomjuk meg az ÁFA analitika sorok kigyűjtése gombot.</p>
+</li>
+</ol>
+<p>A kigyűjtés azokat az áfatételeket veszi figyelembe, amelyek:</p>
+<ul>
+<li class="">
+<p>áfa teljesítési dátuma az időszak kezdő és befejező dátuma közé esik,</p>
+</li>
+<li class="">
+<p>típusa Eladás vagy Beszerzés,</p>
+</li>
+<li class="">
+<p>nem olyan áfakönyvelési kombinációval készültek, amelyen be van jelölve Az áfaanalitikában nem szerepel,</p>
+</li>
+<li class="">
+<p>nincsenek kihagyva az eÁFA bevallásból (eÁFA bevallásból kihagyva=nem),</p>
+</li>
+<li class="">
+<p>nem halasztott áfás tételek. Halasztott (pl. pénzforgalmi elszámolású) áfánál csak a megvalósuláskor keletkező tétel kerül be.</p>
+</li>
+</ul>
+<p>Minden áfatételből egy analitika sor készül a hozzá tartozó adózási információkkal (standard adókód) és adópozíciókkal (adóalap, adó, levonható adó). A kigyűjtés végén a rendszer kiszámítja a bevallás összegző adatait, és elkészíti a 07-es és 08-as melléklap (fordított adózású értékesítések és beszerzések) sorait.</p>
+<p>Egy analitika verzióba csak egyszer lehet kigyűjteni a tételeket. Ha a könyvelés vagy a paraméterezés változott, hozzunk létre új verziót (Új gomb), és abba gyűjtsük ki újra. Az analitika sorai kézzel nem módosíthatók és nem törölhetők. Az analitika verzió nem törölhető, ha bevallás hivatkozik rá.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=az-áfa-analitika-karton>Az ÁFA Analitika karton<a href=#az-áfa-analitika-karton class=hash-link aria-label="Direct link to Az ÁFA Analitika karton" title="Direct link to Az ÁFA Analitika karton" translate=no>​</a></h3>
+<p>Az Általános adatok gyorslapon az időszak, a verzió, a sorok száma és a 7%-os és 12%-os felvásárlások száma látható.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image233-b5a47b1ba117b196d776ab60414bcff0.png width=1191 height=590 class=img_ev3q /></p>
+<p>A Bevallás összegző adatok gyorslap a kigyűjtéskor töltődik:</p>
+<ul>
+<li class="">
+<p>Fizetési pozíció összege és Levonási pozíció összege: az analitika sorokból számított fizetendő és levonható adó.</p>
+</li>
+<li class="">
+<p>Előző időszakról beszámítható csökkentő tétel összege: kézzel adható meg, az előző időszakról áthozott, beszámítható követelés.</p>
+</li>
+<li class="">
+<p>Tárgyidőszakban megállapított… különbözet, Befizetendő adó összege, Visszaigényelhető adó összege: a rendszer számolja.</p>
+</li>
+<li class="">
+<p>Következő időszakra átvihető követelés összege: ha a különbözet negatív, és a visszaigénylés feltételei nem nyíltak meg, ide írjuk a különbözet abszolútértékét. Csak 0 vagy a különbözet abszolútértéke adható meg. Kitöltése esetén a visszaigényelhető adó 0 lesz.</p>
+</li>
+<li class="">
+<p>Elévült követelés: jelölő az elévült követelés jelzésére.</p>
+</li>
+</ul>
+<p>Az Eredeti bevallás összegző adatai gyorslapot önellenőrzésnél és helyesbítésnél kell manuálisan kitölteni az eredeti (módosított) bevallás összegző adataival.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image234-f17106ad9370b3a413a742a0aa96f9c6.png width=1186 height=176 class=img_ev3q /></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=áfa-analitika-sorok>Áfa analitika sorok<a href=#áfa-analitika-sorok class=hash-link aria-label="Direct link to Áfa analitika sorok" title="Direct link to Áfa analitika sorok" translate=no>​</a></h3>
+<p>A karton alsó részén az analitika sorai láthatók: bizonylatszám, belső bizonylatszám, áfatétel száma, adó esedékességi napja, bizonylat típusa, partner adatai, áfaszámlák stb. Az áfatétel száma mezőn lefúrva meg tudjuk nézni a sor alapjául szolgáló áfatételt. A sorokon a következő műveletek érhetők el:</p>
+<ul>
+<li class="">
+<p>Adózási információk kigyűjtése: a megnyíló ablakban látszik a kiválasztott sor standard adókódja és a használt áfaügylet- és áfatermékkönyvelési csoport kombinációja. Itt az ÁFA analitika adózási pozíciók kigyűjtése gombbal nézhetjük meg az adott sor adózási pozícióit (fizetendő, visszaigényelhető).</p>
+</li>
+<li class="">
+<p>Számla adókódjainak lekérdezése a NAV-tól: a NAV által a sor számlájához megállapított adókódokat és áfa-figyelmeztetéseket tölti le Excel munkafüzetbe. Csak az Online Számla rendszerbe beküldött számlákra működik.</p>
+</li>
+<li class="">
+<p>Bizonylatszám módosítása: ha az eÁFA beállításokban be van kapcsolva a Bizonylatszám módosítása az analitikában, a bejövő számlák sorainak bizonylatszáma (a szállítói számlaszám) külön oldalon javítható. Más adat nem módosítható. Ha később új analitika verziót gyűjtünk ki, abban a bizonylatszám ismét az eredeti, az áfa tételben szereplő bizonylatszám lesz.</p>
+</li>
+</ul>
+<blockquote>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image235-9c64d9a437c4c95780a2858a51d67b0c.png width=1640 height=272 class=img_ev3q /></p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image236-c7c5dbd232c7651d2182d1f84f731876.png width=858 height=209 class=img_ev3q /></p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image237-09a48c88de64565b45c0efea7ea8513b.png width=863 height=258 class=img_ev3q /></p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image238-6322ea87fb588adbd35cd849d8e51a5b.png width=855 height=435 class=img_ev3q /></p>
+</blockquote>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=kimutatások>Kimutatások<a href=#kimutatások class=hash-link aria-label="Direct link to Kimutatások" title="Direct link to Kimutatások" translate=no>​</a></h3>
+<ul>
+<li class="">
+<p>eÁFA Áfaanalitika: az áfatételek riportja adókódokkal, az áfabevallási időszak dátumaira szűrve. Az eÁFA adminisztrációja oldalról, az analitika listáról és kartonról is indítható. Nem szükséges hozzá kigyűjtött eÁFA analitika. <img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image239-3ef4bced5e03498286e287b9d04931d0.png width=1132 height=542 class=img_ev3q /></p>
+</li>
+<li class="">
+<p>Bevallás exportálás Excelbe: az analitika sorait bevallási adókód és standard adókód szerint csoportosítva exportálja, külön munkalapon a bevallás összesítőjével, fejadataival, melléklapjaival, csatolmányaival és naplójával.</p>
+</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=eáfa-bevallás>eÁFA bevallás<a href=#eáfa-bevallás class=hash-link aria-label="Direct link to eÁFA bevallás" title="Direct link to eÁFA bevallás" translate=no>​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=új-bevallás-létrehozása>Új bevallás létrehozása<a href=#új-bevallás-létrehozása class=hash-link aria-label="Direct link to Új bevallás létrehozása" title="Direct link to Új bevallás létrehozása" translate=no>​</a></h3>
+<p>A bevallásokat az eÁFA adminisztrációja oldalon a Bevallások csempével érjük el (eÁFA bevallás lista). Az Új bevallás gomb létrehozza a bevallást, és megnyitja a kartonját. Létrehozáskor a rendszer automatikusan kitölti:</p>
+<ul>
+<li class="">
+<p>a bevallás számát az eÁFA beállításokban megadott számozási körből,</p>
+</li>
+<li class="">
+<p>a bevallás gyakoriságát az eÁFA beállításokból (havi v. negyedéves v. éves)</p>
+</li>
+<li class="">
+<p>az adószámot az eÁFA beállításokból,</p>
+</li>
+<li class="">
+<p>a VPID-számot a Vállalat adataiból,</p>
+</li>
+<li class="">
+<p>a beküldés verzióját (1).</p>
+</li>
+</ul>
+<p>Ezután válasszuk ki az Áfabevallási időszak számát. A rendszer ekkor a bevalláshoz rendeli az időszak legutolsó analitika verzióját (ÁFA analitika verzió száma; szükség esetén más verzió is választható), és beállítja a Bevallás jellegét: ha az időszakra még nincs alapbevallás, Alapbevallás, ha már van, Önellenőrzés. A NAV által elutasított alapbevallás nem számít. Helyesbítés kézzel választható.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=a-bevallás-karton-gyorslapjai>A bevallás karton gyorslapjai<a href=#a-bevallás-karton-gyorslapjai class=hash-link aria-label="Direct link to A bevallás karton gyorslapjai" title="Direct link to A bevallás karton gyorslapjai" translate=no>​</a></h3>
+<p><strong>Általános</strong>: a bevallás azonosító adatai, típusa (rendes időszaki vagy pl. megszűnés, átalakulás miatti), fajtája, gyakorisága, időszaka, beküldés verziója, jellege, NAV kiértesítés szerinti javítás, visszaigénylés jogcímkódja, VPID-szám, valamint a NAV oldali státusz és a hibák száma.</p>
+<p><strong>Módosítás adatai</strong>: önellenőrzésnél és helyesbítésnél a módosított bevallás azonosítója, a módosítás sorszáma, illetve NAV kiértesítés szerinti javításnál a hibásnak minősített bevallás vonalkódja.</p>
+<p><strong>Bevallási nyilatkozatok</strong>: visszautalási döntés (nem kér visszautalást, teljes összeg visszaigénylése, átvezetési kérelem), adózói státusz és az eljárási nyilatkozatok (pl. küszöbérték-túllépés, évközi gyakoriságváltás, soron kívüli bevallás kódja).</p>
+<p><strong>Kiutalási rendelkezések</strong>: visszaigénylés esetén a belföldi vagy külföldi bankszámla, illetve a postai kifizetés adatai. A belföldi bankszámlaszámnak 2x8 vagy 3x8 számjegyből vagy érvényes IBAN-ból kell állnia.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image240-29ea46123457681c2526ff26f609520a.png width=1699 height=838 class=img_ev3q /></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=melléklapok>Melléklapok<a href=#melléklapok class=hash-link aria-label="Direct link to Melléklapok" title="Direct link to Melléklapok" translate=no>​</a></h3>
+<p>A bevallás kartonról és listáról a következő melléklapok nyithatók meg:</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image241-41990dab88e24a6d13ea454cfe078a3d.png width=717 height=279 class=img_ev3q /></p>
+<p><strong>02-es melléklap – állatbetegség</strong>: az állatbetegséggel összefüggő kártalanítás miatti fizetési halasztás adatai.</p>
+<p><strong>04-es melléklap – önellenőrzés</strong>: önellenőrzés adatai. Ha ki van töltve, a bevallás jellege csak Önellenőrzés lehet.</p>
+<p><strong>06-os melléklap – behajthatatlan követelés</strong>: a sorokat az analitika soraihoz kell kapcsolni (analitika sor száma), ebből képződik a PG06-os adókód. Ha a bevallás időszakát vagy analitika verzióját módosítjuk, a 06-os melléklap sorai törlődnek.</p>
+<p><strong>09-es melléklap – személygépkocsi alvázszámok</strong>.</p>
+<p><strong>A88-as melléklap – új közlekedési eszköz értékesítése</strong>.</p>
+<p><strong>170-es melléklap – átvezetési és kiutalási kérelem</strong> a pénzforgalmat lebonyolító bizonylatokhoz.</p>
+<p><strong>07-es és 08-as melléklap – fordított adózású értékesítések és beszerzések</strong>: az analitika kigyűjtésekor automatikusan készülnek, az analitika listáról és kartonról nyithatók meg.</p>
+<p>Ha egyes tételekhez melléklap kitöltésére van szükség, olyan adókódot állítsunk be a könyveléshez, amely tartalmazza adott melléklap kódját (PGxx), kivéve a 6-os melléklap, az utólag is beállítható.</p>
+<p>Feltöltés előtt a rendszer ellenőrzi a melléklapok és az analitika összhangját: ha az analitikában PG06, PG07 vagy PG08 adókód szerepel, a megfelelő melléklapnak is tartalmaznia kell sorokat, illetve a kitöltött 06-os melléklapnak analitika sorra kell hivatkoznia.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=csatolmányok>Csatolmányok<a href=#csatolmányok class=hash-link aria-label="Direct link to Csatolmányok" title="Direct link to Csatolmányok" translate=no>​</a></h3>
+<p>Az eÁFA csatolmányok oldalt a bevallásból nyissuk meg.</p>
+<p>Jelenleg csak faktorálási szerződést lehet csatolni a bevalláshoz. A csatolmányt a bevallás feltöltése előtt kell beküldeni, 3 napig tárolja a NAV, addig ha új verziót küldünk be a bevallásból, a csatolmányt nem kell újra beküldeni.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image242-966f2a6ee7c087e99c0909dd1e942b0a.png width=1572 height=191 class=img_ev3q /></p>
+<p>Műveletek:</p>
+<p><strong>Melléklet(ek) feltöltése BC-be</strong>: fájl(ok) csatolása a bevalláshoz. Válasszuk ki a csatolmány típusát (pl. faktorálási szerződés).</p>
+<p><strong>Csatolmány faktorálási szerződés adatok</strong>: faktorálási szerződésnél a szerződés adatainak megadása, ezek kitöltése feltöltés előtt kötelező.</p>
+<p><strong>Melléklet küldése NAV-hoz</strong>: a fájl feltöltése a NAV tárhelyére. A NAV által visszaadott csatolmány azonosító korlátozott ideig érvényes (lásd érvényesség kezdete és vége).</p>
+<p><strong>Melléklet törlése a NAV tárhelyről</strong>: a feltöltött melléklet törlése, ezzel a tárhely felszabadítható. Feldolgozás alatt álló bevallás mellékletei nem törölhetők.</p>
+<p><strong>Melléklet lista lekérdezése</strong>: az adózó NAV tárhelyén lévő mellékletek listája Excel munkafüzetben.</p>
+<p>Ha a bevallás feltöltésekor van még fel nem töltött vagy lejárt azonosítójú csatolmány, a rendszer felajánlja, hogy most feltölti őket, vagy nélkülük folytatja.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=a-bevallás-feltöltése>A bevallás feltöltése<a href=#a-bevallás-feltöltése class=hash-link aria-label="Direct link to A bevallás feltöltése" title="Direct link to A bevallás feltöltése" translate=no>​</a></h3>
+<p>A bevallás kartonon nyomjuk meg a Bevallás feltöltése gombot. A rendszer:</p>
+<p>1. ellenőrzi, hogy a bevallás feltölthető-e (beadott bevallás nem tölthető fel újra),</p>
+<p>2. ellenőrzi a melléklapokat és a csatolmányokat,</p>
+<p>3. előállítja a bevallás XML-t, tömöríti, legfeljebb 5 partícióra bontja és hasheli,</p>
+<p>4. feltölti a partíciókat a NAV-hoz, majd lezárja a feltöltést,</p>
+<p>5. lekérdezi a feldolgozás állapotát. Ha a NAV pár másodperc alatt végez, az eredmény azonnal látszik. Ha nem, a feldolgozás állapotát a rendszer a háttérben figyeli, és erről értesítést jelenít meg. Ilyenkor az oldalt F5-tel frissítve ellenőrizhetjük a státuszt.</p>
+<p>A státuszt kézzel is lekérdezhetjük a Bevallás feldolgozási állapotának lekérdezése gombbal.</p>
+<p>Ha a normál feltöltés a hashelés során hibára fut, használjuk a Bevallás feltöltése (böngészős hashelés) tartalék műveletet, amely a hashelést a böngészőben végzi.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=a-bevallás-státuszai>A bevallás státuszai<a href=#a-bevallás-státuszai class=hash-link aria-label="Direct link to A bevallás státuszai" title="Direct link to A bevallás státuszai" translate=no>​</a></h3>
+<p><strong>Nyitott</strong>: még nincs feltöltve, vagy a NAV megszakította a be nem fejezett feltöltést.</p>
+<p><strong>Feltöltés folyamatban</strong>: a partíciók feltöltése zajlik.</p>
+<p><strong>Feltöltött</strong>: a feltöltés lezárult, a NAV feldolgozza.</p>
+<p><strong>Feldolgozott</strong>: a NAV feldolgozta a bevallást, és az beadható.</p>
+<p><strong>Elutasított</strong>: a bevallás beadást akadályozó hibát tartalmaz, vagy a feldolgozás után 30 napon belül nem adták be. Javítsuk a hibákat, és töltsük fel újra.</p>
+<p><strong>Beadott</strong>: a bevallás be lett adva.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=hibák-és-naplók>Hibák és naplók<a href=#hibák-és-naplók class=hash-link aria-label="Direct link to Hibák és naplók" title="Direct link to Hibák és naplók" translate=no>​</a></h3>
+<p>A hibalista frissítéséhez nyomjuk meg a Bevallás feldolgozási állapotának lekérdezése gombot A NAV által visszaadott hibák és figyelmeztetések a Bevallási naplóba kerülnek (eredmény kód, hibakód, elem neve, összeg, üzenet). Megtekintéséhez a bevalláson nyomja meg a Bevallási napló gombot. A bevallás Hibák száma mezője a legutóbb beküldött verzió hibáinak számát mutatja.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image243-97072b542b9941402bda26275303afcc.png width=1804 height=741 class=img_ev3q /></p>
+<p>Ha az eÁFA beállítások NAV kapcsolat lapján be van kapcsolva a Kommunikációs napló bekapcsolva mező, minden NAV hívás kérése és válasza mentésre kerül. A bevallás kartonon a Kommunikációs napló a bevallás hívásait, az eÁFA beállításokban az összes hívást mutatja. A bevallási napló bejegyzéséből letölthető az azt létrehozó NAV hívás kérése és válasza.</p>
+<p>Hibás bevallásnál javítsuk a könyvelést vagy a paraméterezést, gyűjtsük ki az analitikát új verzióba, állítsuk be a bevalláson az új analitika verziót, írjuk át a hibát okozó beállítást a bevalláson, töltsük ki a szükséges melléklapot stb. majd töltsük fel újra a bevallást. Az újabb feltöltésnél a beküldés verziója eggyel nő.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=a-bevallás-beadása>A bevallás beadása<a href=#a-bevallás-beadása class=hash-link aria-label="Direct link to A bevallás beadása" title="Direct link to A bevallás beadása" translate=no>​</a></h3>
+<p>Feldolgozott státuszú bevallást a Bevallás beadása gombbal adhatunk be. A rendszer megerősítést kér. A beadás nem vonható vissza. Feldolgozás után a bevallást 30 napon belül be kell adni, különben a NAV elutasítja.</p>
+<p>A beadás után a BEVFELD XML letöltése gombbal tölthető le a NAV által visszaadott BEVFELD XML. A BEVFELD XML letöltése után a bevallás és a hozzá tartozó adatok (melléklapok, csatolmányok) már nem módosíthatók és nem törölhetők, és a bevallás nem tölthető fel újra. A BEVFELD XML megléte igazolja, hogy benyújtották az adott bevallást.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=önellenőrzés-és-helyesbítés>Önellenőrzés és helyesbítés<a href=#önellenőrzés-és-helyesbítés class=hash-link aria-label="Direct link to Önellenőrzés és helyesbítés" title="Direct link to Önellenőrzés és helyesbítés" translate=no>​</a></h3>
+<p>Beadott bevallás nem módosítható és nem tölthető fel újra. Módosításhoz:</p>
+<p>1. gyűjtsük ki az időszak analitikáját új verzióba,</p>
+<p>2. hozzunk létre új bevallást ugyanarra az időszakra. Mivel már van alapbevallás, a bevallás jellege automatikusan Önellenőrzés lesz (szükség esetén Helyesbítésre állítható),</p>
+<p>3. töltsük ki a Módosítás adatai gyorslapot (módosított bevallás azonosítója, módosítás sorszáma), önellenőrzésnél a 04-es melléklapot, és az analitika kartonon az Eredeti bevallás összegző adatait,</p>
+<p>4. töltsük fel, majd adjuk be a bevallást.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=lekérdezések-és-egyeztetés-a-nav-adataival>Lekérdezések és egyeztetés a NAV adataival<a href=#lekérdezések-és-egyeztetés-a-nav-adataival class=hash-link aria-label="Direct link to Lekérdezések és egyeztetés a NAV adataival" title="Direct link to Lekérdezések és egyeztetés a NAV adataival" translate=no>​</a></h2>
+<p>A bevallás kartonon és listán a következő lekérdezések és exportok érhetők el:</p>
+<p><strong>Bevallás lista lekérdezése</strong>: a bevallás időszakára a NAV-hoz beküldött bevallások listája, a válasz XML letöltésével.</p>
+<p><strong>Beadott analitika letöltése a NAV-tól</strong>: a beadott bevalláshoz eredetileg feltöltött áfaanalitika XML. Csak beadott bevallásra, a beadástól számított 90 napig érhető el.</p>
+<p><strong>Bizonylatlista lekérdezés indítása</strong>: a NAV a bevallás időszakára (legfeljebb 35 nap) a háttérben összeállítja a számlák, pénztárgép-bizonylatok és vámhatározatok listáját. Az eredményt a rendszer a háttérben figyeli, és amint elkészül, eltárolja (Bizonylatlista státusz: Kész). A NAV az eredményt 24 óráig tárolja.</p>
+<p><strong>Bizonylatlista eredmény Excelbe</strong>: a bizonylatlista Excel munkafüzetben, külön munkalapon az Online Számla számlák, a pénztárgép-adatok és a vámhatározatok. Ha az eredmény még nincs eltárolva, a rendszer előbb lekéri a NAV-tól. A lista a saját könyveléssel való egyeztetésre szolgál.</p>
+<p><strong>Vámhatározatok Excelbe</strong>: a bevallás időszakában kiállított vámhatározatok (eVÁM/CDPS) és adókódjaik, importőrként és közvetett vámjogi képviselőként is. Az időszak legfeljebb 35 napos lehet.</p>
+<p><strong>Bevallás XML letöltése</strong>: a NAV-nak küldendő bevallás XML letöltése ellenőrzéshez.</p>
+<p><strong>Áfabevallás exportálása Excelbe</strong>: a bevallás analitikája, összesítője, fejadatai, melléklapjai, csatolmányai és naplója Excelben.</p>
+<p><strong>Export a NAV eÁFA Tool Excel-sablonjába</strong>: a bevallás fejadatai, analitika sorai és melléklapjainak exportja a NAV eÁFA Tool Excel-sablonjában, amelyet a NAV eÁFA Tool program be tud olvasni. Az adatok szerkeszthetők import előtt az excelben, vagy importálás után a NAV eÁFA Tool programban. A NAV eÁFA Tool program képes eÁFA M2M xml fájlt készíteni, a fájl ezután az eÁFA weboldalon kézzel feltölthető, és a bevallás így is beadható.</p>
+<p><img decoding=async loading=lazy src=/hep-doc-test-001/assets/images/image245-6f4309fea537f16632b33a18b5f90579.png width=1238 height=1751 class=img_ev3q /></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/e-afa/017-e-fa-m2m-g-p-g-p-interf-sz copy.md" target=_blank rel="noopener noreferrer" class=theme-edit-this-page><svg fill=currentColor height=20 width=20 viewBox="0 0 40 40" class=iconEdit_Z9Sw aria-hidden=true><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"/></g></svg>Edit this page</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href=/hep-doc-test-001/docs/iktat-s-bej-v-bizonylatok><div class=pagination-nav__sublabel>Previous</div><div class=pagination-nav__label>Iktatás – Bejövő bizonylatok</div></a><a class="pagination-nav__link pagination-nav__link--next" href=/hep-doc-test-001/docs/e-afa/e-afa-miki><div class=pagination-nav__sublabel>Next</div><div class=pagination-nav__label>Miki lapja (eÁFA téma)</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#bevezetés class="table-of-contents__link toc-highlight">Bevezetés</a><ul><li><a href=#törvényi-környezet class="table-of-contents__link toc-highlight">Törvényi környezet</a><li><a href=#az-eáfa-bevallás-benyújtásának-módjai class="table-of-contents__link toc-highlight">Az eÁFA-bevallás benyújtásának módjai</a><li><a href=#a-megvalósításról-dióhéjban class="table-of-contents__link toc-highlight">A megvalósításról dióhéjban</a><li><a href=#regisztráció-az-adóhatóság-honlapján class="table-of-contents__link toc-highlight">Regisztráció az adóhatóság honlapján</a></ul><li><a href=#eáfa-beállítása class="table-of-contents__link toc-highlight">eÁFA beállítása</a><ul><li><a href=#beállítás-ablak class="table-of-contents__link toc-highlight">Beállítás ablak</a><li><a href=#adókódok class="table-of-contents__link toc-highlight">Adókódok</a><li><a href=#áfakönyvelés-mátrix--adókódok-hozzárendelése class="table-of-contents__link toc-highlight">Áfakönyvelés mátrix – adókódok hozzárendelése</a></ul><li><a href=#könyvelés-és-az-áfatételek-eáfa-adatai class="table-of-contents__link toc-highlight">Könyvelés és az áfatételek eÁFA adatai</a><ul><li><a href=#az-áfatételek-új-mezői class="table-of-contents__link toc-highlight">Az áfatételek új mezői</a><li><a href=#főkönyvi-napló-alapértelmezett-bizonylattípus class="table-of-contents__link toc-highlight">Főkönyvi napló: alapértelmezett bizonylattípus</a><li><a href=#szállítók-és-vevők-adatai class="table-of-contents__link toc-highlight">Szállítók és vevők adatai</a><li><a href=#ellenőrzések-könyveléskor class="table-of-contents__link toc-highlight">Ellenőrzések könyveléskor</a><li><a href=#vámhatározat-könyvelése class="table-of-contents__link toc-highlight">Vámhatározat könyvelése</a><li><a href=#részben-le-nem-vonható-áfa class="table-of-contents__link toc-highlight">Részben le nem vonható áfa</a><li><a href=#könyvelt-bizonylat-kihagyása-az-eáfa-bevallásból class="table-of-contents__link toc-highlight">Könyvelt bizonylat kihagyása az eÁFA bevallásból</a><li><a href=#fordított-áfás-termékek-beszerzése-értékesítése-xx65a-07-08-as-lap class="table-of-contents__link toc-highlight">Fordított áfás termékek beszerzése-értékesítése (xx65A 07-08-as lap)</a></ul><li><a href=#áfaanalitika class="table-of-contents__link toc-highlight">Áfaanalitika</a><ul><li><a href=#áfabevallási-időszakok class="table-of-contents__link toc-highlight">Áfabevallási időszakok</a><li><a href=#új-analitika-létrehozása-és-a-sorok-kigyűjtése class="table-of-contents__link toc-highlight">Új analitika létrehozása és a sorok kigyűjtése</a><li><a href=#az-áfa-analitika-karton class="table-of-contents__link toc-highlight">Az ÁFA Analitika karton</a><li><a href=#áfa-analitika-sorok class="table-of-contents__link toc-highlight">Áfa analitika sorok</a><li><a href=#kimutatások class="table-of-contents__link toc-highlight">Kimutatások</a></ul><li><a href=#eáfa-bevallás class="table-of-contents__link toc-highlight">eÁFA bevallás</a><ul><li><a href=#új-bevallás-létrehozása class="table-of-contents__link toc-highlight">Új bevallás létrehozása</a><li><a href=#a-bevallás-karton-gyorslapjai class="table-of-contents__link toc-highlight">A bevallás karton gyorslapjai</a><li><a href=#melléklapok class="table-of-contents__link toc-highlight">Melléklapok</a><li><a href=#csatolmányok class="table-of-contents__link toc-highlight">Csatolmányok</a><li><a href=#a-bevallás-feltöltése class="table-of-contents__link toc-highlight">A bevallás feltöltése</a><li><a href=#a-bevallás-státuszai class="table-of-contents__link toc-highlight">A bevallás státuszai</a><li><a href=#hibák-és-naplók class="table-of-contents__link toc-highlight">Hibák és naplók</a><li><a href=#a-bevallás-beadása class="table-of-contents__link toc-highlight">A bevallás beadása</a><li><a href=#önellenőrzés-és-helyesbítés class="table-of-contents__link toc-highlight">Önellenőrzés és helyesbítés</a></ul><li><a href=#lekérdezések-és-egyeztetés-a-nav-adataival class="table-of-contents__link toc-highlight">Lekérdezések és egyeztetés a NAV adataival</a></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class=footer__title>Docs</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=/hep-doc-test-001/docs/intro>HEP Basic</a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>Multisoft</div><ul class="footer__items clean-list"><li class=footer__item><a href=https://www.multisoft.hu/hep-magyar-nyelvu-bc-nav-lokalizacio target=_blank rel="noopener noreferrer" class=footer__link-item>HEP home<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>More</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=/hep-doc-test-001/blog>Blog</a><li class=footer__item><a href=https://github.com/facebook/docusaurus target=_blank rel="noopener noreferrer" class=footer__link-item>GitHub<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a></ul></div></div><div class="footer__bottom text--center"><div class=footer__copyright>Copyright © 2026 My Project, Inc. Built with Docusaurus.</div></div></div></footer></div></body>

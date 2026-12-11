@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmultisoft_hep_demo=self.webpackChunkmultisoft_hep_demo||[]).push([["7688"],{7809(e){e.exports=JSON.parse('{"metadata":{"permalink":"/hep-doc-test-001/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
